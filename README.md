@@ -21,6 +21,12 @@ Telegram via OpenClaw.
 - `notes/` repo-local operational notes
 - `artifacts/` generated outputs that belong in git
 
+## Working Conventions
+
+- Use feature branches for non-trivial work when possible.
+- Keep a short handoff note in `inbox/` when a task needs follow-up.
+- Store reusable report templates or operating notes in `notes/`.
+
 ## Notes
 
 - Keep the repository lightweight.
